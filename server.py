@@ -251,7 +251,7 @@ def roots_signature() -> list:
 
 
 def now_str() -> str:
-    return datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    return datetime.now().strftime("%Y-%m-%d %H:%M")
 
 
 def read_text(path: str, limit: int = 400_000) -> str:
