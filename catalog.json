@@ -1,0 +1,52 @@
+{
+  "_说明": "GitHub 项目看板的人工整理层（可选）。categories 是开源项目的用途分类（按数组顺序展示），items 按项目目录名匹配：desc=卡片上的一句用途，category=分类 key（必须在 categories 里），repo=补齐的上游 owner/repo，kind=改判归属（oss/own，例如放在自有工程目录里的第三方项目）。ownCategories 是自有工程的分类定义（不写则默认一个「自有工程」分类）。改完点页面右上「重新扫描」生效。下方 items 里的 your-repo / my-tool / my-project 是示例条目，请按自己的项目改写或删掉。",
+  "categories": [
+    {
+      "key": "content",
+      "name": "内容生产",
+      "blurb": "把想法或文本变成视频、动画、配音、图片与 3D 模型"
+    },
+    {
+      "key": "collect",
+      "name": "采集、发布与自动化",
+      "blurb": "抓网页与数据源、订阅 RSS，把做好的内容自动发出去"
+    },
+    {
+      "key": "dev",
+      "name": "开发与 Agent",
+      "blurb": "Agent 运行时、桌面 IDE、命令行工具与运行环境"
+    },
+    {
+      "key": "learn",
+      "name": "资料与学习",
+      "blurb": "源码、提示词、教程与图片素材，主要用来读和参考"
+    },
+    {
+      "key": "misc",
+      "name": "小工具与实验",
+      "blurb": "试装后待评估、或只在本地跑的小项目"
+    }
+  ],
+  "ownCategories": [
+    {
+      "key": "own-project",
+      "name": "自有工程",
+      "blurb": "自己写、自己维护的工程"
+    }
+  ],
+  "items": {
+    "your-repo": {
+      "category": "dev",
+      "desc": "示例：一句话说明这个项目是干什么的（把 your-repo 换成你的目录名）"
+    },
+    "my-tool": {
+      "category": "misc",
+      "desc": "示例：小工具，catalog 里写了 desc 就优先用它当卡片用途"
+    },
+    "my-project": {
+      "kind": "own",
+      "category": "own-project",
+      "desc": "示例：自有工程可以只写 desc；category 对应 ownCategories 里的 key"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# 派生缓存：扫描结果与体积，删掉只会让下次启动慢一点
+.cache.json
+.cache.json.tmp
+__pycache__/
+*.pyc
+*.bak*
+.DS_Store
+
+# 用户本地扫描根配置（从 roots.json.example 复制生成，不提交）
+roots.json

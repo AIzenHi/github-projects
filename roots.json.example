@@ -1,0 +1,24 @@
+{
+  "_说明": "复制本文件为 roots.json（已 gitignore）后按自己的机器改路径。删除 _ 开头的说明键也可以。路径支持 ~ 和环境变量，相对路径按启动时的工作目录解析。roots 每项：path=扫描根目录，depth=下钻层数（1=只看直接子目录），kind=oss（开源/第三方）或 own（自有工程），label=界面上的分区名；kind=own 时可用 containers 指定「分类容器」目录名（容器自身不算项目，其直接子目录才算），strict=true 表示容器内只认带项目特征（.git/README/包清单）的子目录；exclude 里的目录名一律跳过。ledgers 是可选的 markdown 表格台账（oss 列：目录|上游|用途|运行时依赖；own 列：项目|一句话|入口|体积），不配置就不读。",
+  "roots": [
+    {
+      "path": "~/repos",
+      "depth": 2,
+      "kind": "oss",
+      "label": "repos"
+    },
+    {
+      "path": "~/myprojects",
+      "depth": 2,
+      "kind": "own",
+      "label": "我的工程",
+      "containers": ["projects", "experiments"],
+      "strict": true,
+      "exclude": ["archive", "old"]
+    }
+  ],
+  "ledgers": {
+    "oss": "~/repos/_index.md",
+    "own": "~/myprojects/_index.md"
+  }
+}
